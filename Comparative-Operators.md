@@ -1,0 +1,1 @@
+There are 6 comparative operators, which are the same from python ( == != > < >= <= ) and works the same.
