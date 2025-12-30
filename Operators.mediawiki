@@ -1,0 +1,9 @@
+Operators are symbols that apply to whatever comes before them, except for the " operator.
+
+* [[# Operator]]
+* [[Strings and " Operator|" Operator]]
+* [[Dice and ! Operator|! Operator]]
+* [[Math Operators]] (+ * - /)
+* [[Logical Operators]] (&& || -- ^)
+* [[Variables| = Opearator]]
+* [[Comparative Operators]] (== != < > <= >=)
