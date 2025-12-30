@@ -6,5 +6,5 @@ The ! Operator can be used to roll a die, but if the value it receives isn't a d
 d6 ! #
 d20 ! #
 ```
-RandomValue(1,6)
+RandomValue(1,6) <br>
 RandomValue(1,20)
