@@ -7,8 +7,8 @@ RO 0 T= #
 0.5f 8.2f T= #
 1a 1f T= #
 ```
-True
-False
-False
-True
-False
+True <br>
+False <br>
+False <br>
+True <br>
+False 
