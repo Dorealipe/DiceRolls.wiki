@@ -3,7 +3,8 @@ Operators are symbols that apply to whatever comes before them, except for the "
 * [[# Operator]]
 * [[" Operator|Strings and " Operator]]
 * [[! Operator|Dice and ! Operator]]
-* [[Math Operators]] (+ * - /)
+* [[T= Operator]]
+* [[Math Operators]] (+ * - / **)
 * [[Logical Operators]] (&& || -- ^)
 * [[= Opearator|Variables]]
 * [[Comparative Operators]] (== != < > <= >=)
