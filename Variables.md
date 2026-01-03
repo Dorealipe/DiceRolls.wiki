@@ -1,7 +1,7 @@
 Any variable will instantly be replaced with it's value.
 # = Operator and Variable Definition
 Variables can be defined by writing `value name =`. <br>
-To reinstate a variable you should use the [" operator](Strings-and-"-operator) to turn the variable name into a string, other wise.
+To reinstate a variable you should use the [" operator](Strings-and-"-operator) to turn the variable name into a string, otherwise, the variable name will be replaced by it's value, causing unexpected behavior.
 ## Examples
 ```
 3 a =
@@ -29,5 +29,15 @@ n #
 n del
 ```
 16.8 <br>
-n
+n <br>
 VARIABLE_DELETION_ERROR: Can't find variable 'n' in vars
+# Constants
+Constants are defined by putting a variable in ALL_CAPS, and can't be normally changed, needing to be deleted to be reinstated.
+## Examples
+```
+16 0.5f ** N =
+N #
+2 " N =
+```
+4.0
+VARIABLE_DEFINITION_ERROR: Can't modify constant 'N'
